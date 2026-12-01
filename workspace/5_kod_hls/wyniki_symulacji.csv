@@ -1,0 +1,6 @@
+Wariant;Jednostki_MAC_P;Tryb_Dataflow;Wagi_int4;Takty_na_wejscie;Czas_ms_100MHz;Przyspieszenie_Speedup;BRAM_KB;BRAM_Procent_Z7020;Miesci_sie_w_BRAM;Max_blad_vs_TFLite;Prog_MSE;Srednie_MSE_Norma;Decyzja_Norma;Srednie_MSE_Anomalia;Decyzja_Anomalia
+Wariant 0 (Baseline: 1 MAC, Sekwencyjny, int8);1;NIE (Sekwencyjny);NIE (Pelne int8);268176;2.682;1.00x;271.9;43.2%;TAK;0;81;79;NORMA (0);82;ANOMALIA (1)
+Ulepszenie 1a (4 jednostki MAC, Sekwencyjny, int8);4;NIE (Sekwencyjny);NIE (Pelne int8);70032;0.700;3.83x;271.9;43.2%;TAK;0;81;79;NORMA (0);82;ANOMALIA (1)
+Ulepszenie 1b (8 jednostek MAC, Sekwencyjny, int8);8;NIE (Sekwencyjny);NIE (Pelne int8);37008;0.370;7.25x;271.9;43.2%;TAK;0;81;79;NORMA (0);82;ANOMALIA (1)
+Ulepszenie 2+4 (8 MAC, Dataflow, int8, Prog w FPGA);8;TAK (Blok na warstwe);NIE (Pelne int8);12160;0.122;22.05x;272.6;43.3%;TAK;0;81;79;NORMA (0);82;ANOMALIA (1)
+Ulepszenie 3 (8 MAC, Dataflow, int4 srodek, Prog);8;TAK (Blok na warstwe);TAK (L1-L8 int4);12160;0.122;22.05x;223.6;35.5%;TAK;188;81;7369;ANOMALIA (1);7253;ANOMALIA (1)
